@@ -1,0 +1,55 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+/build
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment files (keep .env.example tracked)
+.env*
+!.env.example
+
+# Local SQLite database, runtime logs & study telemetry exports
+paperkit.db
+paperkit.db-shm
+paperkit.db-wal
+.paperkit.pid
+paperkit.log
+exports/
+
+# Paper-related assets, preprocessed data, and draft specs
+*.pdf
+data/papers/*.json
+public/papers/*.pdf
+paper/
+papers/
+specs/
+
+# Python preprocess caches & virtualenvs
+preprocess/__pycache__/
+preprocess/.venv/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
